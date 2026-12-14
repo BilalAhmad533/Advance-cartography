@@ -2,6 +2,8 @@
 
 An interactive choropleth web map of **labour's share of GDP** by country, built with **Leaflet.js** for the Advanced Cartography course.
 
+**🌍 Live map: <https://bilalahmad533.github.io/Advance-cartography/>**
+
 ![Map preview](assets/preview.png)
 
 ## Features
